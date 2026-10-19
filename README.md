@@ -6,6 +6,19 @@ Tracks changes to bookstore locations participating in Singapore CulturePass.
 
 <!-- CHANGELOG_START -->
 <details open>
+<summary><strong>2026-10-19</strong> (Total locations: 49 -> 50)</summary>
+
+<ul><li><details><summary>Added (1)</summary>
+
+| Name | Address | Postal Code |
+|------|---------|-------------|
+| Pepple Studiomarket | Blk 866A Tampines Street 83, #03-06 Tampines Central Community Complex | 521866 |
+
+</details></li></ul>
+
+</details>
+
+<details open>
 <summary><strong>2026-09-29</strong> (Total locations: 48 -> 49)</summary>
 
 <ul><li><details><summary>Added (1)</summary>
