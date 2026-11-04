@@ -6,6 +6,19 @@ Tracks changes to bookstore locations participating in Singapore CulturePass.
 
 <!-- CHANGELOG_START -->
 <details open>
+<summary><strong>2026-11-04</strong> (Total locations: 50 -> 51)</summary>
+
+<ul><li><details><summary>Added (1)</summary>
+
+| Name | Address | Postal Code |
+|------|---------|-------------|
+| Elm Tree Parc Point | Blk 302 Tengah Park Avenue #01-10, Parc point | 690302 |
+
+</details></li></ul>
+
+</details>
+
+<details open>
 <summary><strong>2026-10-19</strong> (Total locations: 49 -> 50)</summary>
 
 <ul><li><details><summary>Added (1)</summary>
