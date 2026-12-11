@@ -46,14 +46,6 @@
     "longitude": 103.9038302796507
   },
   {
-    "id": "et690302",
-    "name": "Elm Tree Parc Point",
-    "address": "Blk 302 Tengah Park Avenue #01-10, Parc point",
-    "postalCode": "690302",
-    "latitude": 1.360625151008428,
-    "longitude": 103.7387679710782
-  },
-  {
     "id": "gb089839",
     "name": "Grassroots Book Room",
     "address": "25 Bukit Pasoh Road",
@@ -132,6 +124,20 @@
     "postalCode": "199474",
     "latitude": 1.301571915734163,
     "longitude": 103.8594551299997
+  },
+  {
+    "id": "et730888",
+    "name": "Elm Tree - 888 Plaza",
+    "address": "Blk 888 Woodlands Drive 50, #01-727, 888 Plaza",
+    "postalCode": "730888"
+  },
+  {
+    "id": "et690302",
+    "name": "Elm Tree - Parc Point",
+    "address": "Blk 302 Tengah Park Avenue #01-10, Parc point",
+    "postalCode": "690302",
+    "latitude": 1.360625151008428,
+    "longitude": 103.7387679710782
   },
   {
     "id": "pb467360",

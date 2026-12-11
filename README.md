@@ -6,6 +6,27 @@ Tracks changes to bookstore locations participating in Singapore CulturePass.
 
 <!-- CHANGELOG_START -->
 <details open>
+<summary><strong>2026-12-11</strong> (Total locations: 51 -> 52)</summary>
+
+<ul><li><details><summary>Added (1)</summary>
+
+| Name | Address | Postal Code |
+|------|---------|-------------|
+| Elm Tree - 888 Plaza | Blk 888 Woodlands Drive 50, #01-727, 888 Plaza | 730888 |
+
+</details></li></ul>
+
+<ul><li><details><summary>Changed (1)</summary>
+
+| Name | Address | Postal Code |
+|------|---------|-------------|
+| ~~Elm Tree Parc Point~~ <br> Elm Tree - Parc Point | Blk 302 Tengah Park Avenue #01-10, Parc point | 690302 |
+
+</details></li></ul>
+
+</details>
+
+<details open>
 <summary><strong>2026-11-04</strong> (Total locations: 50 -> 51)</summary>
 
 <ul><li><details><summary>Added (1)</summary>
