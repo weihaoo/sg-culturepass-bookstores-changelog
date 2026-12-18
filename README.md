@@ -6,6 +6,21 @@ Tracks changes to bookstore locations participating in Singapore CulturePass.
 
 <!-- CHANGELOG_START -->
 <details open>
+<summary><strong>2026-12-18</strong> (Total locations: 52 -> 55)</summary>
+
+<ul><li><details><summary>Added (3)</summary>
+
+| Name | Address | Postal Code |
+|------|---------|-------------|
+| Hook on Books | 114 Neil Road (Level 1) | 088852 |
+| Elm Tree - Pasir Ris Mall | 7 Pasir Ris Central #02-20, Pasir Ris Mall | 519612 |
+| POPULAR Bookstore - Jurong Point | 1 Jurong West Central 2, #02-50, Jurong Point | 648886 |
+
+</details></li></ul>
+
+</details>
+
+<details open>
 <summary><strong>2026-12-11</strong> (Total locations: 51 -> 52)</summary>
 
 <ul><li><details><summary>Added (1)</summary>

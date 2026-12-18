@@ -54,6 +54,12 @@
     "longitude": 103.840488850403
   },
   {
+    "id": "hob088852",
+    "name": "Hook on Books",
+    "address": "114 Neil Road (Level 1)",
+    "postalCode": "088852"
+  },
+  {
     "id": "lwbs608586",
     "name": "Lingzi Warehouse Books Sale",
     "address": "No. 48 Toh Guan Road East, #06-106",
@@ -140,6 +146,12 @@
     "longitude": 103.7387679710782
   },
   {
+    "id": "et519612",
+    "name": "Elm Tree - Pasir Ris Mall",
+    "address": "7 Pasir Ris Central #02-20, Pasir Ris Mall",
+    "postalCode": "519612"
+  },
+  {
     "id": "pb467360",
     "name": "POPULAR Bookstore - Bedok Mall",
     "address": "311 New Upper Changi Road, B2-02/35/36, Bedok Mall",
@@ -210,6 +222,12 @@
     "postalCode": "579837",
     "latitude": 1.350481253450499,
     "longitude": 103.848760473211
+  },
+  {
+    "id": "pb648886",
+    "name": "POPULAR Bookstore - Jurong Point",
+    "address": "1 Jurong West Central 2, #02-50, Jurong Point",
+    "postalCode": "648886"
   },
   {
     "id": "pb689812",
